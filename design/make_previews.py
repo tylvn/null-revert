@@ -125,17 +125,17 @@ def make_extra_preview():
 
     draw_centered(d, (W // 2, 96), "NULL REVERT · 空值回调", font(FONT_CN_BOLD, 54),
                   (245, 250, 255, 255))
-    draw_centered(d, (W // 2, 152), "Vanilla vs Reverted  ·  原版 vs 回调", font(FONT_EN_BOLD, 26),
+    draw_centered(d, (W // 2, 152), "Vanilla vs Reverted  ·  原版 vs 回调", font(FONT_CN_BOLD, 26),
                   (112, 222, 230, 255))
 
     # two columns
     rounded_panel(d, (70, 210, 590, 640), 22, (30, 16, 40, 220), (220, 110, 130, 200), 3)
     rounded_panel(d, (690, 210, 1210, 640), 22, (12, 30, 48, 220), (92, 226, 226, 220), 3)
-    draw_centered(d, (330, 260), "VANILLA  /  原版", font(FONT_EN_BOLD, 34), (240, 150, 160, 255))
-    draw_centered(d, (950, 260), "REVERTED  /  回调后", font(FONT_EN_BOLD, 34), (118, 236, 232, 255))
+    draw_centered(d, (330, 260), "VANILLA / 原版", font(FONT_CN_BOLD, 34), (240, 150, 160, 255))
+    draw_centered(d, (950, 260), "REVERTED / 回调后", font(FONT_CN_BOLD, 34), (118, 236, 232, 255))
 
-    rows = [("Deal damage", "10 / 13+", "10 / 13+", False),
-            ("Apply Weak", "1 / 2+", "2 / 3+", True),
+    rows = [("Deal damage", "10 / 13", "10 / 13", False),
+            ("Apply Weak", "1 / 2", "2 / 3", True),
             ("Channel Dark", "1", "1", False)]
     for i, (label, left, right, changed) in enumerate(rows):
         y = 330 + i * 96

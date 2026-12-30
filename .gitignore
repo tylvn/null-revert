@@ -13,3 +13,6 @@ workshop/workspace.json
 # OS / editor files
 Thumbs.db
 .DS_Store
+
+# Uploader log
+mod-uploader.log
