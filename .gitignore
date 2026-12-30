@@ -1,0 +1,15 @@
+# Build outputs
+bin/
+obj/
+.build/
+.vs/
+
+# Uploader runtime state (contains personal Steam upload metadata)
+workshop/mod_id.txt
+workshop/uploaded_content.txt
+workshop/mod-uploader.log
+workshop/workspace.json
+
+# OS / editor files
+Thumbs.db
+.DS_Store

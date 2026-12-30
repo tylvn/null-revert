@@ -1,0 +1,11 @@
+{
+  "id": "NullRevert",
+  "name": "Null Revert (空值回调)",
+  "author": "Xia",
+  "version": "1.0.0",
+  "description": "Reverts the Defect attack card Null in place: apply 2 Weak (was 1), upgraded 3 Weak (was 2). Directly patches the vanilla card without adding a new card ID, with no framework dependency and no PCK; descriptions update automatically in all 17 languages.",
+  "has_dll": true,
+  "has_pck": false,
+  "affects_gameplay": true,
+  "min_game_version": "0.115.0"
+}
