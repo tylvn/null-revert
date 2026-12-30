@@ -1,0 +1,22 @@
+[b]Null Revert (空值回调)[/b]
+
+Reverts Defect's attack card [b]Null[/b] to its pre-nerf Weak values [b]directly on the original card[/b] — no new card is created and the vanilla card is not disabled. Existing decks, saves, card pools and statistics keep using the same card ID.
+
+[list]
+[*][b]Base:[/b] apply [b]2 Weak[/b] (vanilla: 1 Weak)
+[*][b]Upgraded:[/b] apply [b]3 Weak[/b] (vanilla: 2 Weak)
+[*]Damage (10 / 13 upgraded) and Channel 1 Dark are unchanged.
+[/list]
+
+由于虚弱数值来自 [b]{WeakPower}[/b] 动态变量，卡牌描述会在[b]全部 17 种游戏语言[/b]中自动更新，无需本地化文件或 PCK 资源覆盖。
+
+[b]Compatibility / 兼容性[/b]
+- Standalone: no BaseLib / RitsuLib dependency, no PCK, only NullRevert.dll + NullRevert.json.
+- Five independent Harmony guard layers (CanonicalVars, DynamicVars, OnUpgrade, UpgradeInternal, OnPlay), each installed with its own try/catch so a game update renaming one member will not silently disable the mod.
+- Verified on Slay the Spire 2 [b]v0.115.0[/b]; [b]affects_gameplay: true[/b] for multiplayer checks.
+
+[b]Install / 安装[/b]
+Subscribe directly via Steam Workshop, or copy NullRevert.dll and NullRevert.json into the game's mods/NullRevert/ folder. Modded saves are separate from vanilla saves.
+
+[b]Source / 源码[/b]
+https://github.com/tylvn/null-revert

@@ -1,0 +1,9 @@
+﻿{
+  "title": "Null Revert (空值回调)",
+  "description": "",
+  "visibility": "public",
+  "changeNote": "1.0.0 - Initial release for v0.115.0",
+  "tags": ["Cards", "Balance", "QoL", "Simplified Chinese", "English", "DefectCard"],
+  "dependencies": [],
+  "contentDescriptors": []
+}

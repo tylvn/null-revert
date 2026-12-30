@@ -32,7 +32,7 @@ Because `PowerVar<WeakPower>` is a dynamic variable, the card description update
 
 ## Installation
 
-1. Subscribe to the mod on the [Steam Workshop](https://steamcommunity.com/app/2868840/workshops/) (recommended), **or** manually place `NullRevert.dll` and `NullRevert.json` into:
+1. Subscribe to the mod on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3866715436) (recommended), **or** manually place `NullRevert.dll` and `NullRevert.json` into:
    ```
    <Steam>/steamapps/common/Slay the Spire 2/mods/NullRevert/
    ```

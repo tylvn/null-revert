@@ -32,7 +32,7 @@
 
 ## 安装方法
 
-1. 推荐在 [Steam 创意工坊](https://steamcommunity.com/app/2868840/workshops/) 订阅；也可手动将 `NullRevert.dll` 与 `NullRevert.json` 放入：
+1. 推荐在 [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3866715436) 订阅；也可手动将 `NullRevert.dll` 与 `NullRevert.json` 放入：
    ```
    <Steam>/steamapps/common/Slay the Spire 2/mods/NullRevert/
    ```
